@@ -1,5 +1,11 @@
 # Accounts Payable API
 
+Este foi meu primeiro projeto utilizando Java e Spring Boot.
+
+Ele foi desenvolvido com foco em aprendizado e prática dos principais conceitos de desenvolvimento backend, incluindo APIs REST, arquitetura em camadas, DTOs, validações e organização de código.
+
+## 📌 Sobre o projeto
+
 API REST desenvolvida em **Java** utilizando **Spring Boot** para gerenciamento de clientes e contas. O projeto simula uma integração com o SERPRO para validação e processamento de pagamentos, seguindo uma arquitetura em camadas.
 
 ## Funcionalidades
@@ -129,20 +135,6 @@ Content-Type: application/json
   "endereco": "Rua Um"
 }
 ```
-
-Cadastro de conta:
-
-```http
-POST /conta/{cpfCnpj}
-```
-
-```json
-{
-  ...
-}
-```
-
-> Os campos podem variar conforme os DTOs definidos na aplicação.
 
 ---
 
